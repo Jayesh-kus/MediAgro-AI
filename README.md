@@ -1,1 +1,1 @@
-# MediAgro-AI
+MediAgroAI
